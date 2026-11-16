@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
@@ -22,32 +22,26 @@
 <body>
 
     <div id="principal_page">
-        <!-- Cabeçalho -->
         <header>
             <div class="header_all">
                 <div class="header_top">
-                    <!-- Marca -->
                     <a href="index.html" class="text_mark">
                         <p><span>MEU-</span><span>COOKIE</span></p>
                     </a>
-                    <!-- Pesquisa -->
                     <input type="text" placeholder="Buscar Cookies...">
-                    <!-- Botão de Busca -->
                     <div class="button_search">
                         <a href="#">
-                            <img src="" alt="">
+                            <img src="img/lupa.png" alt="Buscar">
                         </a>
                     </div>
-                    <!-- Modo Claro e Escuro -->
                     <div class="change_mode">
                         <a href="#">
-                            <img src="" alt="">
+                            <img src="img/lua.png" alt="Mudar para o modo escuro">
                         </a>
                     </div>
-                    <!-- Carrinho -->
                     <div class="shopping_cart">
-                        <a href="#">
-                            <img src="" alt="">
+                        <a href="carrinho.html">
+                            <img src="img/carrinho.png" alt="Carrinho">
                         </a>
                     </div>
                 </div>
@@ -56,12 +50,12 @@
                     <nav class="menu">
                         <a href="index.html" class="active">INÍCIO</a>
                         <a href="cookie.html">COOKIES</a>
-                        <a href="#">PEDIDOS</a>
-                        <a href="#">PERFIL</a>
+                        <a href="pedidos.html">PEDIDOS</a>
+                        <a href="perfil.html">PERFIL</a>
                     </nav>
                     <div class="auth">
-                        <a href="#" class="login">LOGIN</a>
-                        <a href="#" class="register">CADASTRO</a>
+                        <a href="login.html" class="login">LOGIN</a>
+                        <a href="cadastro.html" class="register">CADASTRO</a>
                     </div>
                 </div>
             </div>
@@ -84,8 +78,8 @@
                         <p><span>Minhas receitas, entregues quentinhas na sua <br>porta em até 40 minutos. Entre e
                                 escolha o <br>seu sabor</span></p>
                         <div class="banner_buttons">
-                            <a href="#" class="view_cookies">VER COOKIES</a>
-                            <a href="#" class="create_account">CRIAR CONTA</a>
+                            <a href="cookie.html" class="view_cookies">VER COOKIES</a>
+                            <a href="cadastro.html" class="create_account">CRIAR CONTA</a>
                         </div>
                     </div>
                     <!-- Imagem -->
@@ -121,9 +115,9 @@
                         <h3>Chuva de Cookies</h3>
                         <p>Mova o pote para pegar os cookies. Fuja dos queimados!</p>
                         <div class="cg-legend">
-                            <span><canvas data-spr="cookie" width="8" height="8"></canvas>+1</span>
-                            <span><canvas data-spr="gold" width="8" height="8"></canvas>+5</span>
-                            <span><canvas data-spr="burnt" width="8" height="8"></canvas>perde vida</span>
+                            <span><canvas data-spr="normal" width="8" height="8"></canvas>+1</span>
+                            <span><canvas data-spr="dourado" width="8" height="8"></canvas>+5</span>
+                            <span><canvas data-spr="queimado" width="8" height="8"></canvas>perde vida</span>
                         </div>
                         <a href="#" class="cg-btn" id="cg-start">Press start</a>
                         <span class="cg-help">Setas ← → ou arraste o dedo / mouse</span>
@@ -131,11 +125,11 @@
 
                     <div class="cg-over" id="cg-end" hidden>
                         <h3>Game over</h3>
-                        <span class="cg-record" id="cg-newrec" hidden>★ Novo recorde! ★</span>
+                        <span class="cg-record" id="cg-newrec" hidden>Novo recorde!</span>
                         <p id="cg-endtxt">Você pegou 0 cookies.</p>
                         <div class="cg-btns">
                             <a href="#" class="cg-btn" id="cg-again">Jogar de novo</a>
-                            <a class="cg-btn cg-ghost" href="#" id="cg-shop">Pedir cookies de verdade</a>
+                            <a class="cg-btn cg-ghost" href="cookie.html" id="cg-shop">Pedir cookies de verdade</a>
                         </div>
                     </div>
                 </div>
@@ -146,6 +140,7 @@
         <div class="mais_vendidos">
             <p>MAIS VENDIDOS</p>
             <div class="produtos">
+                <!-- IMAGEM: colocar a foto de cada cookie mais vendido dentro destes 4 quadrados -->
                 <div></div>
                 <div></div>
                 <div></div>
@@ -154,7 +149,7 @@
         </div>
 
         <div class="biscoito_3d">
-            <p>UM EXEMPLO DO NOSSO BISCOITO</p>
+            <p>UM EXEMPLO DO NOSSO BISCOITO!!</p>
             <a href="#" class="janela_3d" id="abrir_3d" aria-label="Abrir o biscoito 3D">
                 <span class="window_bar">
                     <span>BISCOITO.EXE</span>
@@ -167,7 +162,6 @@
             </a>
         </div>
 
-        <!-- Janela do biscoito 3D (abre ao clicar no biscoito) -->
         <div class="fundo_3d" id="fundo_3d" hidden>
             <div class="janela_3d_aberta" role="dialog" aria-modal="true" aria-label="Biscoito em 3D">
                 <div class="window_bar">
@@ -183,7 +177,6 @@
         </div>
     </div>
 
-    <!-- Rodapé -->
     <footer>
         <div class="rodape_colunas">
             <div class="rodape_coluna">
@@ -210,6 +203,9 @@
     </footer>
 
     <script src="layout.js"></script>
+    <script src="api.js"></script>
+    <script src="conta.js"></script>
+    <script src="cabecalho.js"></script>
     <script src="script.js"></script>
     <script src="game.js"></script>
     <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
