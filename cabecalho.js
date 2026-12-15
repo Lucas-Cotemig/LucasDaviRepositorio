@@ -51,7 +51,7 @@ const iconeModo = document.querySelector('header .change_mode img');
 function aplicarModo() {
     const escuro = localStorage.getItem('meucookie-modo') === 'escuro';
     document.documentElement.classList.toggle('escuro', escuro);
-    iconeModo.src = escuro ? 'img/sol.png' : 'img/lua.png';
+    iconeModo.src = escuro ? 'sol.png' : 'lua.png';
     iconeModo.alt = escuro ? 'Mudar para o modo claro' : 'Mudar para o modo escuro';
 }
 
